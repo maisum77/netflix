@@ -1,0 +1,412 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto:700,900');
+*
+{
+    margin: 0;
+    padding: 0;
+}
+main{
+    
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    /* opacity: 0.33; */
+     background: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.496),
+      rgba(0, 0, 0, 0.787)
+    ),
+    url("assets/images/bg.jpg");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+.box{
+  display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    padding: 20px; 
+    width: 90%; 
+    gap: 15px; 
+    color: white;
+}
+
+.box h1 {
+    font-size: 2.5rem; 
+    line-height: 1.2; 
+    text-align: center;
+    font-weight: 700;
+    font-family: 'Roboto';
+}
+
+.box p {
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    font-family: 'Roboto';
+}
+
+.box h3 {
+    font-size: 1rem;
+    margin-top: 10px; 
+    font-weight: 400;
+    text-align: center;
+    font-family: 'Roboto';
+}
+.box .email
+{
+    position: relative;
+}
+.email input
+{
+  padding: 10px;
+  border-radius: calc(0.1875rem);
+  border-width: 0.0625rem;
+}
+.email button
+{
+  padding: 10px;
+  border-radius: calc(0.1875rem);
+  border-width: 0.0625rem;
+  background-color: red;
+  color: white;
+  font-family: 'Roboto';
+}
+.login
+{
+  position: absolute; 
+  display: flex ;
+  top: 0; 
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  padding: 20px;
+  padding-left: 20px;
+}
+
+
+.login img {
+    
+    width: 9.25rem;
+    height: 2.5rem
+}
+
+.login button {
+    padding: 8px 18px;
+    border-radius: 4px; /* Consistent with other borders */
+    border: none;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: 'Roboto';
+}
+.Page2
+{
+  
+  background-color: black;
+  width: 100%;
+  height: 60vh;
+  padding: 0;
+  
+}
+.Page2 h5
+{
+  padding: 30px;
+  font-size: 2.5rem;
+  font-weight: 1000;
+  color: white;
+  width: auto;
+  height: auto;
+  font-family: 'Roboto';
+}
+.child
+{
+  width: 60px;
+  height: 60px;
+  /* overflow: hidden; */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform .3s ease; 
+  font-family: 'Roboto';
+  
+}
+.shows 
+{
+  
+  display: grid;
+    grid-template-columns: 0.5fr 0.5fr 0.5fr 0.5fr 0.5fr;
+  
+  gap: 120px; 
+  padding: 0 10%; 
+  justify-items: space-evenly;
+  transform: scale(1);
+  font-family: 'Roboto';
+}
+.child:hover { 
+  transform: scale(1.08);
+  z-index: 1; 
+}
+.boxs {
+display: grid;
+
+grid-template-columns: 1fr 1fr 1fr 1fr;
+padding: 20px;
+gap:10px;
+background-color: black;
+}
+.page3 h2
+{
+  color: white;
+  font-size: 2rem;
+  padding: 25px;
+  font-weight: 1000;
+  background-color: black;
+  font-family: 'Roboto';
+  
+}
+.box1
+{
+  padding: 30px;
+  border: 4px solid grey;
+  border-radius: 20px;
+  color: white;
+  background-color: #0B0B0B; /* A very dark charcoal/black base color */
+    background-image:
+        /* Subtle purple glow in the top-left area */
+        radial-gradient(circle at 10% 20%, rgba(150, 50, 200, 0.08) 0%, transparent 60%),
+        /* Subtle pink glow in the bottom-right area */
+        radial-gradient(circle at 90% 80%, rgba(255, 100, 180, 0.05) 0%, transparent 60%);
+    background-repeat: no-repeat; /* Prevents the gradients from repeating */
+    background-attachment: fixed; /* Optional: keeps the background fixed even if content scrolls */
+    background-position: center center;
+    font-family: 'Roboto';
+  
+}
+.box2
+{
+  padding: 30px;
+  border: 4px solid grey;
+   border-radius: 20px;
+   color: white;
+   background-color: #0B0B0B; /* A very dark charcoal/black base color */
+    background-image:
+        /* Subtle purple glow in the top-left area */
+        radial-gradient(circle at 10% 20%, rgba(150, 50, 200, 0.08) 0%, transparent 60%),
+        /* Subtle pink glow in the bottom-right area */
+        radial-gradient(circle at 90% 80%, rgba(255, 100, 180, 0.05) 0%, transparent 60%);
+    background-repeat: no-repeat; /* Prevents the gradients from repeating */
+    background-attachment: fixed; /* Optional: keeps the background fixed even if content scrolls */
+    background-position: center center;
+    font-family: 'Roboto';
+}.box3
+{
+  padding: 30px;
+  border: 4px solid grey;
+   border-radius: 20px;
+   color: white;
+   background-color: #0B0B0B; /* A very dark charcoal/black base color */
+    background-image:
+        /* Subtle purple glow in the top-left area */
+        radial-gradient(circle at 10% 20%, rgba(150, 50, 200, 0.08) 0%, transparent 60%),
+        /* Subtle pink glow in the bottom-right area */
+        radial-gradient(circle at 90% 80%, rgba(255, 100, 180, 0.05) 0%, transparent 60%);
+    background-repeat: no-repeat; /* Prevents the gradients from repeating */
+    background-attachment: fixed; /* Optional: keeps the background fixed even if content scrolls */
+    background-position: center center;
+    font-family: 'Roboto';
+}.box4
+{
+  padding: 30px;
+  border: 4px solid grey;
+   border-radius: 20px;
+   color: white;  
+   background-color: #0B0B0B; /* A very dark charcoal/black base color */
+    background-image:
+        /* Subtle purple glow in the top-left area */
+        radial-gradient(circle at 10% 20%, rgba(150, 50, 200, 0.08) 0%, transparent 60%),
+        /* Subtle pink glow in the bottom-right area */
+        radial-gradient(circle at 90% 80%, rgba(255, 100, 180, 0.05) 0%, transparent 60%);
+    background-repeat: no-repeat; /* Prevents the gradients from repeating */
+    background-attachment: fixed; /* Optional: keeps the background fixed even if content scrolls */
+    background-position: center center;
+    font-family: 'Roboto';
+}
+
+
+
+.faq-section {
+    background-color: black; /* Background for the entire FAQ section */
+    padding: 70px 45px; /* Top/bottom padding, and side padding */
+    text-align: center; /* Center the main heading */
+    max-width: 100%; /* Limit the width of the FAQ section */
+    margin: 0 auto; /* Center the section on the page */
+}
+
+.faq-section h2 {
+    font-size: 3rem; /* Larger font size for the main heading */
+    margin-bottom: 40px; /* Space below the main heading */
+    font-weight: 700; /* Bold font weight */
+    font-family: 'Roboto';
+}
+
+/* Individual FAQ Item Container */
+.faq-item {
+    margin-bottom: 10px; /* Space between each FAQ item */
+}
+
+/* Details element (the collapsible container) */
+.faq-item details {
+    background-color: #303030; /* Dark grey background for each item */
+    color: white;
+    font-size: 1.5rem; /* Font size for questions */
+    text-align: left; /* Align text to the left */
+    border-radius: 4px; /* Slightly rounded corners */
+    overflow: hidden; /* Ensures content stays within bounds */
+    font-family: 'Roboto';
+}
+
+/* Summary element (the question part) */
+.faq-item summary {
+    padding: 20px 30px; /* Padding inside the question bar */
+    list-style: none; /* Hide the default triangle/arrow */
+    cursor: pointer; /* Indicate it's clickable */
+    position: relative; /* For positioning the custom icon */
+    font-weight: 400; /* Regular font weight for questions */
+    transition: background-color 0.2s ease; /* Smooth transition on hover */
+    font-family: 'Roboto';
+}
+
+/* Hover effect for summary */
+.faq-item summary:hover {
+    background-color: #414141; /* Slightly lighter grey on hover */
+}
+
+/* Custom Plus/Minus Icon for Summary */
+.faq-item summary::after {
+    content: '+'; /* Default plus icon */
+    font-size: 3rem; /* Large icon size */
+    position: absolute;
+    right: 30px; /* Position to the right */
+    top: 50%;
+    transform: translateY(-50%); /* Vertically center */
+    transition: transform 0.2s ease; /* Smooth transition for icon rotation */
+    line-height: 1; /* Adjust line height to prevent vertical alignment issues */
+}
+
+/* Change icon to minus when details is open */
+.faq-item details[open] summary::after {
+    content: 'x'; /* 'x' for minus, or you can use a unicode character like '\2715' */
+    transform: translateY(-50%) rotate(45deg); /* Rotate 'x' to look like a minus */
+}
+
+/* Content (answer) inside details */
+.faq-item details p {
+    padding: 20px 30px 20px; /* Padding for the answer text */
+    border-top: 1px solid black; /* Separator line between question and answer */
+    font-size: 1.25rem; /* Font size for answers */
+    line-height: 1.5; /* Spacing between lines of text */
+    font-weight: 400; /* Regular font weight */
+    font-family: 'Roboto';
+}
+
+/* Adjust padding for multiple paragraphs in the answer */
+.faq-item details p + p {
+    padding-top: 0; /* No extra top padding for subsequent paragraphs */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .faq-section {
+        padding: 50px 20px;
+    }
+
+    .faq-section h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .faq-item summary {
+        font-size: 1.2rem;
+        padding: 15px 20px;
+    }
+
+    .faq-item summary::after {
+        font-size: 2rem;
+        right: 20px;
+    }
+
+    .faq-item details p {
+        font-size: 1rem;
+        padding: 15px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .faq-section {
+        padding: 30px 15px;
+    }
+
+    .faq-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .faq-item summary {
+        font-size: 1rem;
+        padding: 12px 15px;
+    }
+
+    .faq-item summary::after {
+        font-size: 1.5rem;
+        right: 15px;
+    }
+
+    .faq-item details p {
+        font-size: 0.9rem;
+        padding: 12px 15px;
+    }
+}
+
+.signup-input-section{
+  background-color: black;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  
+}
+.signup-input-section h3
+{
+  display: flex;
+  justify-content: center;
+  color: white;
+  font-family: 'Roboto';
+}
+.foot
+{
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.foot input
+{
+  width: 20%;
+  height: 200%;
+  border-radius: 10px;
+  font-family: 'Roboto';
+
+}
+.foot button
+{
+  width: 10%;
+  height: 200%;
+  border-radius: 1rem;
+  background-color: red;
+  color: white;
+  font-family: 'Roboto';
+}
